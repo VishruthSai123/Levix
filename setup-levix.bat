@@ -43,7 +43,7 @@ echo.
 echo 🎉 Levix setup complete!
 echo Next steps:
 echo 1. Create the repository on GitHub
-echo 2. Run: git push -u origin main  
+echo 2. Run: git push -u origin main
 echo 3. Start building AI features!
 
 pause

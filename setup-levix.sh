@@ -34,7 +34,7 @@ echo -e "\n${YELLOW}Step 5: Committing Levix rebrand...${NC}"
 git commit -m "🎉 Initial Levix rebrand from VS Code OSS
 
 - Updated product.json with Levix branding
-- Modified package.json for Levix identity  
+- Modified package.json for Levix identity
 - Updated README.md with Levix description and features
 - Enhanced LICENSE.txt with proper attribution
 - Added CONTRIBUTING-LEVIX.md with project guidelines
