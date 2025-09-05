@@ -1,23 +1,31 @@
-# Visual Studio Code - Open Source ("Code - OSS")
+# Levix - AI-Powered Code Editor
+*Built on Visual Studio Code - Open Source ("Code - OSS")*
 [![Feature Requests](https://img.shields.io/github/issues/microsoft/vscode/feature-request.svg)](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc)
 [![Bugs](https://img.shields.io/github/issues/microsoft/vscode/bug.svg)](https://github.com/microsoft/vscode/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3Abug)
 [![Gitter](https://img.shields.io/badge/chat-on%20gitter-yellow.svg)](https://gitter.im/Microsoft/vscode)
 
 ## The Repository
 
-This repository ("`Code - OSS`") is where we (Microsoft) develop the [Visual Studio Code](https://code.visualstudio.com) product together with the community. Not only do we work on code and issues here, we also publish our [roadmap](https://github.com/microsoft/vscode/wiki/Roadmap), [monthly iteration plans](https://github.com/microsoft/vscode/wiki/Iteration-Plans), and our [endgame plans](https://github.com/microsoft/vscode/wiki/Running-the-Endgame). This source code is available to everyone under the standard [MIT license](https://github.com/microsoft/vscode/blob/main/LICENSE.txt).
+This repository ("Levix") is an AI-powered code editor built on top of the open-source Visual Studio Code (Code - OSS) foundation. Levix enhances the traditional VS Code experience with advanced AI capabilities, similar to Cursor, providing intelligent code completion, AI-powered debugging, and seamless development workflows.
 
-## Visual Studio Code
+This project is based on the original [Visual Studio Code](https://github.com/microsoft/vscode) repository and is available under the standard [MIT license](LICENSE.txt).
+
+## Levix AI IDE
 
 <p align="center">
   <img alt="VS Code in action" src="https://user-images.githubusercontent.com/35271042/118224532-3842c400-b438-11eb-923d-a5f66fa6785a.png">
 </p>
 
-[Visual Studio Code](https://code.visualstudio.com) is a distribution of the `Code - OSS` repository with Microsoft-specific customizations released under a traditional [Microsoft product license](https://code.visualstudio.com/License/).
+Levix is an AI-enhanced code editor that builds upon the solid foundation of Visual Studio Code - Open Source. It combines the simplicity and power of VS Code with cutting-edge AI capabilities to revolutionize your development experience.
 
-[Visual Studio Code](https://code.visualstudio.com) combines the simplicity of a code editor with what developers need for their core edit-build-debug cycle. It provides comprehensive code editing, navigation, and understanding support along with lightweight debugging, a rich extensibility model, and lightweight integration with existing tools.
+**Key Features:**
+- 🤖 **AI-Powered Code Completion** - Intelligent suggestions powered by advanced language models
+- 🔍 **Smart Code Analysis** - AI-driven bug detection and code optimization
+- 💬 **Conversational Coding** - Chat with AI to solve coding problems in real-time
+- 🚀 **Enhanced Productivity** - Automated refactoring and code generation
+- 🎯 **Context-Aware Assistance** - AI understands your project context for better suggestions
 
-Visual Studio Code is updated monthly with new features and bug fixes. You can download it for Windows, macOS, and Linux on [Visual Studio Code's website](https://code.visualstudio.com/Download). To get the latest releases every day, install the [Insiders build](https://code.visualstudio.com/insiders).
+Levix maintains full compatibility with VS Code extensions while adding powerful AI features that make coding faster and more enjoyable.
 
 ## Contributing
 
